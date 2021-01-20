@@ -1,2 +1,4 @@
-User
-Tweet
+User:
+ - CRUD
+Tweet:
+ - Add tweet
